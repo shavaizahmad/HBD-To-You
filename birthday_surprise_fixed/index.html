@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>A Little Birthday Surprise</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="balloon-field" aria-hidden="true">
+    <span class="balloon b1">🎈</span><span class="balloon b2">🎈</span>
+    <span class="balloon b3">🎈</span><span class="balloon b4">🎈</span>
+    <span class="balloon b5">🎈</span><span class="balloon b6">🎈</span>
+  </div>
+  <div class="sparkles" aria-hidden="true">✦　✧　✦　✧　✦</div>
+  <main class="app">
+    <section class="screen active" id="welcome">
+      <div class="eyebrow">A tiny surprise made just for you ✨</div>
+      <div class="hero-icon">💌</div>
+      <h1>Happy Birthday Boss!</h1>
+      <p class="subtitle">I have prepared a little something for you.<br/>Are you ready to make a tiny memory?</p>
+      <button class="btn primary" id="startBtn">Let's see my surprise <span>♡</span></button>
+      <p class="tiny-note">Please… turn your sound on 🔊</p>
+    </section>
+
+
+    <section class="screen" id="wish">
+      <div class="eyebrow">Before we begin…</div>
+      <div class="hero-icon">🥹</div>
+      <h1>Birthday wish is waiting!</h1>
+      <p class="subtitle">Will you accept this little bundle of wishes,<br/>smiles and some totally unnecessary drama?</p>
+      <div class="button-row">
+        <button class="btn primary" id="acceptBtn">Of course, accept! 💗</button>
+        <button class="btn secondary" id="noBtn">Nope 🙃</button>
+      </div>
+      <p class="tiny-note" id="noNote">Try the other button… it's much nicer 😌</p>
+    </section>
+
+
+    <section class="screen" id="gift">
+      <div class="eyebrow">A gift for you</div>
+      <h1>Open your little gift 🎁</h1>
+      <p class="subtitle">Tap the gift. Don't be shy!</p>
+      <button class="gift-wrap" id="giftBtn" aria-label="Open gift">
+        <span class="gift-lid"></span><span class="gift-box">🎁</span><span class="gift-glow"></span>
+      </button>
+      <p class="tiny-note" id="giftNote">A little happiness is hiding inside…</p>
+    </section>
+
+
+    <section class="screen" id="letter">
+      <div class="eyebrow">A little note with Best wishes</div>
+      <div class="hero-icon">💌</div>
+      <h1>For someone pretty awesome</h1>
+      <div class="letter-card"><p id="letterText"></p></div>
+      <button class="btn primary" id="toCakeBtn">There's more! 🎂</button>
+    </section>
+
+
+    <section class="screen" id="cake">
+      <div class="eyebrow">Happy Birthday to you, Happy Birthday Dear Boss</div>
+      <h1>Birthday cake time! 🎂</h1>
+      <p class="subtitle">Tap the knife to cut your cake and make a wish.</p>
+      <div class="cake-scene">
+        <div class="candles"><span class="candle"><i class="flame"></i></span><span class="candle"><i class="flame"></i></span><span class="candle"><i class="flame"></i></span></div>
+        <div class="cake" id="cakePiece"><div class="icing">♡ ♡ ♡</div><div class="cake-body"></div><div class="cake-base"></div></div>
+        <div class="plate"></div>
+      </div>
+      <button class="btn primary" id="cutCakeBtn">🔪 Cut the cake!</button>
+      <p class="tiny-note" id="cakeNote">Make a wish first ✨</p>
+    </section>
+
+
+    <section class="screen" id="final">
+      <div class="eyebrow">Happy Birthday A Nice Person! 🎉</div>
+      <div class="hero-icon celebration-icon">🥳</div>
+      <h1>Keep shining, always!</h1>
+      <p class="subtitle final-message">May your days be full of laughter, kind people,<br/>beautiful surprises and reasons to smile.<br/><b>You deserve all the good things in life.</b></p>
+      <div class="final-card">Thank you for being a wonderful Sutan. 💕<br/>Have the happiest birthday ever!</div>
+      <button class="btn primary" id="lastGiftBtn">One last surprise… 💝</button>
+    </section>
+
+    <section class="screen" id="chocolate">
+      <div class="eyebrow">A little something from me 💗</div>
+      <h1>Wait… I have one more gift!</h1>
+      <p class="subtitle">Someone special is bringing you a little treat. 🥹</p>
+
+      <div class="toy-stage" aria-label="A cute toy boy bringing a chocolate gift">
+        <div class="toy-sparkle sparkle-one">✦</div>
+        <div class="toy-sparkle sparkle-two">♡</div>
+        <div class="toy-boy" id="toyBoy">
+          <div class="toy-shadow"></div>
+          <div class="toy-head">
+            <div class="toy-hair"></div>
+            <span class="toy-eye eye-left"></span><span class="toy-eye eye-right"></span>
+            <span class="toy-blush blush-left"></span><span class="toy-blush blush-right"></span>
+            <span class="toy-smile"></span>
+          </div>
+          <div class="toy-body">
+            <span class="toy-button button-one"></span><span class="toy-button button-two"></span>
+          </div>
+          <div class="toy-arm arm-left"></div><div class="toy-arm arm-right"></div>
+          <div class="toy-leg leg-left"></div><div class="toy-leg leg-right"></div>
+          <div class="chocolate-pack" id="chocolatePack">
+            <span class="pack-ribbon"></span><span class="pack-bow">🎀</span>
+            <span class="pack-heart">♡</span><span class="pack-label">SWEET<br/>TREATS</span>
+            <span class="mini-choco choco-one">🍫</span><span class="mini-choco choco-two">🍬</span>
+          </div>
+        </div>
+      </div>
+
+      <p class="choco-message" id="chocoMessage">A tiny gift, wrapped with lots of love…</p>
+      <button class="btn primary" id="takeChocoBtn">Aww, I'll take it! 🍫</button>
+      <p class="tiny-note" id="chocoNote">This little delivery is especially for you.</p>
+      <button class="replay-link" id="againBtn">Best Wishes ↻</button>
+    </section>
+  </main>
+  <button class="sound-toggle" id="soundBtn" aria-label="Toggle sound">🔊 Sound on</button>
+  <div id="confettiLayer" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
